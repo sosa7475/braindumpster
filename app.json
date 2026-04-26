@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "BrainDump",
+    "slug": "braindump",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "braindump",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": false,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0A0A"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.braindump.app",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "BrainDump needs mic access to record your thoughts."
+      }
+    },
+    "android": {
+      "package": "com.braindump.app",
+      "permissions": ["RECORD_AUDIO"]
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-av",
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      }
+    }
+  }
+}
